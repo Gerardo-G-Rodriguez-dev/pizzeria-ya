@@ -1,0 +1,59 @@
+.pantalla-carga {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(247, 242, 234, 0.88);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    &.visible {
+        display: flex;
+    }
+}
+
+.carga-logo {
+    position: relative;
+    width: 84px;
+    height: 84px;
+    margin: 0 auto;
+}
+
+.carga-anillo {
+    position: absolute;
+    inset: 0;
+    border: 5px solid $color-seleccion;
+    border-top-color: $primary;
+    border-radius: 50%;
+    animation: carga-giro 0.9s linear infinite;
+}
+
+.carga-circulo {
+    position: absolute;
+    inset: 13px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: $primary;
+}
+
+.carga-centro {
+    width: 48%;
+    height: 48%;
+    border-radius: 50%;
+    background: $warning;
+}
+
+@keyframes carga-giro {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carga-anillo {
+        animation-duration: 3s;
+    }
+}

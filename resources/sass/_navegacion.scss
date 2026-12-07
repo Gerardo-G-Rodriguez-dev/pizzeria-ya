@@ -1,0 +1,44 @@
+.barra-vidrio {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid $border-color;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    color: $primary !important;
+}
+
+.logo-circulo {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: $primary;
+    display: grid;
+    place-items: center;
+}
+
+.logo-centro {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: $warning;
+    color: $primary;
+    font-family: 'Inter', sans-serif;
+    font-size: 7px;
+    font-weight: 800;
+    line-height: 26px;
+    text-align: center;
+}
+
+.logo-texto small {
+    display: block;
+    color: $secondary-color;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+}

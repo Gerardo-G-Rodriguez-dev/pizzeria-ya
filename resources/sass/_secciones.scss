@@ -1,0 +1,63 @@
+.fondo-alterno {
+    background: $color-crema;
+}
+
+.etiqueta {
+    background: $color-seleccion;
+    color: $primary;
+    border-radius: 99px;
+    font-weight: 600;
+}
+
+.estrellas {
+    color: $info;
+    letter-spacing: 2px;
+}
+
+.bloque-armar {
+    background: $primary;
+    color: #fff;
+}
+
+.nav-pills .nav-link {
+    background: #fff;
+    color: $body-color;
+    border: 1px solid $border-color;
+    margin-right: 0.5rem;
+
+    &.active {
+        background: $color-seleccion;
+        color: $primary;
+        border: 1.5px solid $primary;
+    }
+}
+
+#menu {
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        width: 340px;
+        height: 340px;
+        right: -90px;
+        top: -70px;
+        border-radius: 50%;
+        background: $warning;
+        opacity: 0.35;
+        filter: blur(90px);
+        pointer-events: none;
+    }
+
+    .container {
+        position: relative;
+    }
+}
+
+.mapa {
+    height: 340px;
+    border-radius: 1.2rem;
+    border: 1px solid $border-color;
+    overflow: hidden;
+}

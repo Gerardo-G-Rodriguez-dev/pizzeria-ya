@@ -1,0 +1,49 @@
+.contenedor-armador {
+    max-width: 1000px;
+}
+
+.resumen-fijo {
+    top: 90px;
+}
+
+.opcion {
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1px solid $border-color;
+    border-radius: 1.1rem;
+    padding: 14px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+
+    &:hover {
+        border-color: $primary;
+    }
+
+    &.seleccionada {
+        background: $color-seleccion;
+        border: 1.5px solid $primary;
+    }
+}
+
+.fila-ingrediente {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: 1px solid $border-color;
+    border-radius: 1.1rem;
+    padding: 10px;
+    margin-bottom: 8px;
+
+    strong {
+        flex: 1;
+    }
+}
+
+.nivel-texto {
+    min-width: 62px;
+    text-align: center;
+    font-weight: 600;
+}

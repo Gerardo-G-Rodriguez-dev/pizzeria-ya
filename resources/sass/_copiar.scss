@@ -1,0 +1,36 @@
+.dato-copiable {
+    border-bottom: 1px dotted $secondary-color;
+    cursor: pointer;
+
+    &:hover {
+        border-bottom-color: $primary;
+        color: $primary;
+    }
+
+    &:focus-visible {
+        border-radius: 4px;
+        outline: 2px solid $primary;
+        outline-offset: 2px;
+    }
+}
+
+.boton-copiar {
+    white-space: nowrap;
+}
+
+.copiado-oculto {
+    position: fixed;
+    top: -1000px;
+    left: 0;
+    opacity: 0;
+}
+
+tr[data-url]:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: -2px;
+}
+
+.boton-copiar-icono {
+    padding: 0.25rem 0.5rem;
+    line-height: 1;
+}

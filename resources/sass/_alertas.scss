@@ -1,0 +1,46 @@
+.contenedor-avisos {
+    z-index: 2100;
+}
+
+.aviso {
+    width: 340px;
+    max-width: calc(100vw - 2rem);
+    border: 1px solid $border-color;
+    border-left-width: 5px;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(31, 41, 51, 0.16);
+}
+
+.aviso-icono {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: $info;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.aviso-exito {
+    border-left-color: $color-exito;
+
+    .aviso-icono {
+        background: $color-exito;
+    }
+}
+
+.aviso-error {
+    border-left-color: $primary;
+
+    .aviso-icono {
+        background: $primary;
+    }
+}
+
+.aviso-info {
+    border-left-color: $info;
+}

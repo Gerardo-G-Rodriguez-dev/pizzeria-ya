@@ -1,0 +1,70 @@
+.menu-fila {
+    position: fixed;
+    z-index: 2050;
+    min-width: 200px;
+    max-width: calc(100vw - 16px);
+    padding: 0.4rem;
+    border: 1px solid $border-color;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(31, 41, 51, 0.2);
+}
+
+.menu-fila-titulo {
+    max-width: 260px;
+    padding: 0.4rem 0.8rem;
+    overflow: hidden;
+    color: $secondary-color;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.menu-fila-opcion {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 0.7rem 0.9rem;
+    border: 0;
+    border-radius: 0.7rem;
+    background: none;
+    color: $body-color;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: left;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+        background: $color-seleccion;
+        color: $body-color;
+        outline: none;
+    }
+
+    &.destructiva {
+        color: $primary;
+    }
+}
+
+.tabla-panel tbody tr.fila-activa > * {
+    --bs-table-bg-state: #{$color-fila-resaltada};
+}
+
+.fila-con-menu {
+    @media (hover: none) {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+    }
+}
+
+.solo-tactil {
+    display: none;
+
+    @media (hover: none) {
+        display: inline;
+    }
+}
